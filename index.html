@@ -336,7 +336,6 @@ function setView(v) {
   const c = views[v]; camera.position.set(...c.pos); controls.target.set(...c.target); roof.visible = c.roof; controls.update();
 }
 document.querySelectorAll('header button[data-v]').forEach(b => b.onclick = () => setView(b.dataset.v));
-setView('photos');
 
 let night = false;
 const baseEmissive = emissives.map(m => m.emissiveIntensity);
@@ -356,7 +355,7 @@ function resize() {
   const w = innerWidth, h = innerHeight - top; canvas.style.height = h + 'px';
   renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix();
 }
-addEventListener('resize', resize); resize(); setNight(false); setView('ext');
+addEventListener('resize', resize); resize(); setNight(false); setView('photos');
 renderer.setAnimationLoop(() => { controls.update(); renderer.render(scene, camera); });
 
 // ---- 2D floor plan (SVG, 60 px per meter) ----
