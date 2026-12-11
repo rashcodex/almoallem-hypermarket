@@ -14,14 +14,15 @@
   button.on{background:#f5b301}
   #night{background:#1f2937;color:#fff}
   #view3d{width:100%;height:calc(100vh - 56px);display:block}
-  #photos{display:none;padding:16px;overflow:auto;height:calc(100vh - 88px)}
+  #photos{display:none;padding:16px}
   #photos .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:14px;max-width:1400px;margin:auto}
   #photos figure{margin:0;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 4px #0002}
-  #photos img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+  #photos img{width:100%;height:auto;aspect-ratio:16/9;display:block;background:#e5e7eb}
   #photos figcaption{padding:8px 12px;font-size:15px}
   #photos p{max-width:1400px;margin:0 auto 12px;font-size:14px;color:#4b5563}
   #plan{display:none;padding:16px;overflow:auto;height:calc(100vh - 88px)}
   #plan svg{background:#fff;max-width:100%;height:auto;border:1px solid #d1d5db}
+  @media(max-width:600px){header{gap:6px;padding:8px}header h1{font-size:15px;flex-basis:100%}button{font-size:13px;padding:6px 10px}}
   .hint{position:fixed;bottom:10px;left:10px;background:#000a;color:#fff;padding:6px 10px;border-radius:6px;font-size:13px}
 </style>
 </head>
@@ -42,14 +43,14 @@
 </header>
 <canvas id="view3d"></canvas>
 <div id="photos"><p>صور تخيلية بالذكاء الاصطناعي مبنية على الموديل — المقاسات المعتمدة في المسقط الأفقي.</p><div class="grid">
-  <figure><img src="renders/ai-01-exterior-day.png" alt="الواجهة بالنهار" loading="lazy" width="1280" height="720"><figcaption>الواجهة بالنهار</figcaption></figure>
-  <figure><img src="renders/ai-02-exterior-night.png" alt="الواجهة بالليل" loading="lazy" width="1280" height="720"><figcaption>الواجهة بالليل</figcaption></figure>
-  <figure><img src="renders/ai-03-left.png" alt="الجنب الشمال" loading="lazy" width="1280" height="720"><figcaption>الجنب الشمال</figcaption></figure>
-  <figure><img src="renders/ai-04-right.png" alt="الجنب اليمين واللوحة الجانبية" loading="lazy" width="1280" height="720"><figcaption>الجنب اليمين واللوحة الجانبية</figcaption></figure>
-  <figure><img src="renders/ai-05-aerial.png" alt="منظر جوي" loading="lazy" width="1280" height="720"><figcaption>منظر جوي</figcaption></figure>
-  <figure><img src="renders/ai-06-interior.png" alt="من الداخل" loading="lazy" width="1280" height="720"><figcaption>من الداخل</figcaption></figure>
-  <figure><img src="renders/ai-07-from-back.png" alt="من آخر المحل ناحية المدخل" loading="lazy" width="1280" height="720"><figcaption>من آخر المحل ناحية المدخل</figcaption></figure>
-  <figure><img src="renders/ai-08-cashier.png" alt="منطقة الكاشير" loading="lazy" width="1280" height="720"><figcaption>منطقة الكاشير</figcaption></figure>
+  <figure><img src="renders/ai-01-exterior-day.jpg" alt="الواجهة بالنهار" loading="lazy" width="1280" height="720"><figcaption>الواجهة بالنهار</figcaption></figure>
+  <figure><img src="renders/ai-02-exterior-night.jpg" alt="الواجهة بالليل" loading="lazy" width="1280" height="720"><figcaption>الواجهة بالليل</figcaption></figure>
+  <figure><img src="renders/ai-03-left.jpg" alt="الجنب الشمال" loading="lazy" width="1280" height="720"><figcaption>الجنب الشمال</figcaption></figure>
+  <figure><img src="renders/ai-04-right.jpg" alt="الجنب اليمين واللوحة الجانبية" loading="lazy" width="1280" height="720"><figcaption>الجنب اليمين واللوحة الجانبية</figcaption></figure>
+  <figure><img src="renders/ai-05-aerial.jpg" alt="منظر جوي" loading="lazy" width="1280" height="720"><figcaption>منظر جوي</figcaption></figure>
+  <figure><img src="renders/ai-06-interior.jpg" alt="من الداخل" loading="lazy" width="1280" height="720"><figcaption>من الداخل</figcaption></figure>
+  <figure><img src="renders/ai-07-from-back.jpg" alt="من آخر المحل ناحية المدخل" loading="lazy" width="1280" height="720"><figcaption>من آخر المحل ناحية المدخل</figcaption></figure>
+  <figure><img src="renders/ai-08-cashier.jpg" alt="منطقة الكاشير" loading="lazy" width="1280" height="720"><figcaption>منطقة الكاشير</figcaption></figure>
 </div></div>
 <div id="plan"></div>
 <div class="hint" id="hint">اسحب بالماوس للّف • العجلة للتكبير • كليك يمين للتحريك</div>
